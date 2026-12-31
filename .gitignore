@@ -1,0 +1,16 @@
+.DS_Store
+build/
+*.swp
+*.lock
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.cer
+xcuserdata/
+DerivedData/
+.swiftpm/
+.idea/
+.vscode/
+*.app
+*.dSYM/

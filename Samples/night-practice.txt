@@ -1,0 +1,25 @@
+Title: Night Practice
+Artist: Studio File
+Key: G
+Capo: 2
+BPM: 84
+
+[Verse]
+G          Cadd9
+Open strings and a quiet room
+Em7        D
+Count the changes in the gloom
+
+[Chorus]
+Cadd9      G
+Hold the night a little longer
+D          Em7
+Play it slower, play it stronger
+
+[Intro]
+e|--3-------3---|
+B|-------0------|
+G|-----0--------|
+D|--------------|
+A|--------------|
+E|--3-----------|
